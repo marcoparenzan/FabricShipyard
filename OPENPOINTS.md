@@ -4,6 +4,8 @@
 
 With the Azure CLI identity, on a workspace with an active capacity: workspace lookup, creation of Eventhouse and Eventstream, table command, wait until running (about one minute), a second deploy that keeps the items, one event sent and found in the table after about ten seconds, removal of both items.
 
+Also verified the same day: the custom endpoint connection string used as the key-based route of an IoT Hub (in AzureIoTShipyard, scenario S15), so no identity has to be granted by hand.
+
 ## Not verified
 
 - Service principal or managed identity: only a user identity was tried.

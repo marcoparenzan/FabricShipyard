@@ -10,4 +10,4 @@
 - Lakehouse, notebooks, semantic model and report as deployable items.
 - Other Eventstream sources (Event Hubs, IoT Hub). The IoT-specific wiring belongs to AzureIoTHarness.
 - A CLI for deploy and remove.
-- Package the two libraries to the local feed once the API settles.
+- Packages `Fabric.Rest` and `Fabric.Pipelines` are in the local feed since 2026-12-12 (used by AzureIoTShipyard); publishing them elsewhere is open.

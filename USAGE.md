@@ -6,6 +6,8 @@
 2. The package `DotNetAzureHarness.RestCore` in the local NuGet feed: run `dotnet pack` in DotNetAzureHarness. It is not on nuget.org.
 3. `dotnet build FabricShipyard.slnx` and `dotnet test FabricShipyard.slnx` (offline).
 
+To use the libraries from another project: `dotnet pack FabricShipyard.slnx` puts them in the local feed.
+
 ## Prerequisites on Fabric
 
 - A workspace on an active Fabric capacity.

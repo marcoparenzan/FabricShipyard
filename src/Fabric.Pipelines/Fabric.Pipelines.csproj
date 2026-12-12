@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Description>Deployable Fabric data structures: Eventstream custom endpoint into an Eventhouse table, with verification.</Description>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Fabric.Rest/Fabric.Rest.csproj" />
+  </ItemGroup>
+</Project>

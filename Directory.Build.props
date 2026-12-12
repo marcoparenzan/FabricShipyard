@@ -1,0 +1,22 @@
+<Project>
+  <!-- Build output goes outside the repository when D:\Dev\BuildArtifacts exists (or BUILD_ARTIFACTS is set). -->
+  <PropertyGroup>
+    <ArtifactsRoot Condition="'$(ArtifactsRoot)' == '' and '$(BUILD_ARTIFACTS)' != ''">$([MSBuild]::EnsureTrailingSlash('$(BUILD_ARTIFACTS)'))FabricShipyard\</ArtifactsRoot>
+    <ArtifactsRoot Condition="'$(ArtifactsRoot)' == '' and Exists('D:\Dev\BuildArtifacts')">D:\Dev\BuildArtifacts\FabricShipyard\</ArtifactsRoot>
+    <ArtifactsRoot Condition="'$(ArtifactsRoot)' == ''">$(MSBuildThisFileDirectory)artifacts\</ArtifactsRoot>
+    <BaseOutputPath>$(ArtifactsRoot)$(MSBuildProjectName)\bin\</BaseOutputPath>
+    <BaseIntermediateOutputPath>$(ArtifactsRoot)$(MSBuildProjectName)\obj\</BaseIntermediateOutputPath>
+    <PackageOutputPath>D:\Dev\NuGetLocalFeed</PackageOutputPath>
+
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+
+    <Version>0.1.0-net11-preview.1</Version>
+    <Authors>Marco Parenzan</Authors>
+    <Copyright>Copyright (c) 2026 Marco Parenzan</Copyright>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+  </PropertyGroup>
+</Project>

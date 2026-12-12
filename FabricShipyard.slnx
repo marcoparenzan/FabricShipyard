@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/Fabric.Pipelines/Fabric.Pipelines.csproj" />
+  <Project Path="src/Fabric.Rest/Fabric.Rest.csproj" />
+  <Project Path="src/Fabric.Tests/Fabric.Tests.csproj" />
+</Solution>

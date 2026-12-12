@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Description>Microsoft Fabric and Kusto over REST: workspaces, items with definitions, long-running operations, KQL management and queries.</Description>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="DotNetAzureHarness.RestCore" Version="0.1.0-net11-preview.1" />
+  </ItemGroup>
+</Project>

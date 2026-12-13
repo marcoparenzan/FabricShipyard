@@ -3,6 +3,7 @@
 ## Done
 
 - Fabric REST client, Kusto client, first pipeline (custom endpoint → Eventstream → Eventhouse), verified live on 2026-12-12.
+- 2026-12-13: packages `preview.2` on `DotNetAzureHarness.RestCore` `preview.4` (no subscription id in long-running-operation errors, device code sign-in that survives a network error, sign-in again for MFA); `Fabric.Rest` and `Fabric.Pipelines` published on the public feed.
 
 ## Next
 

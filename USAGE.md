@@ -3,10 +3,10 @@
 ## Installation
 
 1. .NET 11 SDK.
-2. The package `DotNetAzureHarness.RestCore` in the local NuGet feed: run `dotnet pack` in DotNetAzureHarness. It is not on nuget.org.
+2. The package `DotNetAzureHarness.RestCore` comes from the public feed `https://nuget.marcoparenzan.com/v3/index.json`, already set in `nuget.config`. It is not on nuget.org.
 3. `dotnet build FabricShipyard.slnx` and `dotnet test FabricShipyard.slnx` (offline).
 
-To use the libraries from another project: `dotnet pack FabricShipyard.slnx` puts them in the local feed.
+To use the libraries from another project: `Fabric.Rest` and `Fabric.Pipelines` are on the public feed; `dotnet pack FabricShipyard.slnx` puts them all in the local feed.
 
 ## Prerequisites on Fabric
 
